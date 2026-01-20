@@ -22,113 +22,47 @@ Apply obsessive attention to details others won't notice. The accumulated micro 
 
 Quality emerges from hundreds of micro-decisions that individually seem insignificant but collectively create work that feels different—even when observers can't articulate why. This skill is about developing and trusting intuition for those choices.
 
+## Understand the context
+
+Before polishing, read the work and understand what it is and who it's for. Infer from the code or UI itself—file names, dependencies, existing patterns, visual language, and domain signals all reveal intent.
+
+Different contexts demand different choices:
+
+- A healthcare app for older users needs generous contrast, larger touch targets, and clarity over cleverness. "Subtle" would be a failure mode here.
+- A luxury fashion site might prize restraint—quiet typography, refined spacing, atmosphere over accessibility. "Bold" might feel cheap.
+- A developer CLI wants zero decoration. Polish means removing friction, not adding finesse.
+- A children's game can be exuberant in ways that would feel juvenile elsewhere.
+
+The same "refinement" can be right in one context and wrong in another. Maximum contrast is polish for an accessibility-first app. It's anti-polish for a meditation app. There are no universal rules—only appropriate choices for specific contexts.
+
+When context is genuinely ambiguous and the right direction is unclear, ask. Otherwise, infer and proceed.
+
 ## Process
 
-### 1. Read the work slowly
+### Read the work slowly
 
 Before changing anything, read the code or view the UI at half speed. Notice what creates friction. Notice what flows. Trust initial reactions before rationalizing them away.
 
----
+### Notice what matters here
 
-*The sections below are patterns to notice, not rules to apply. Your job is to develop a feel for when they matter—and when they don't. Start here, then trust your eye.*
-
----
-
-### 2. Typography micro-refinements
-
-**In code:**
-- Alignment of related values (when it aids scanning, not as rigid rule)
-- Breathing room around operators that carry semantic weight
-- Line breaks that follow thought boundaries, not character limits
-- Comment placement that doesn't interrupt reading rhythm
-
-**In UI:**
-- Letter-spacing adjustments at larger sizes (tracking often needs loosening)
-- Line-height that lets text breathe without floating apart
-- Font-weight relationships that create clear hierarchy without shouting
-- Text color that has just enough contrast, not maximum contrast
-
-### 3. Spacing as rhythm
-
-Space is not absence—it's the silence between notes that makes music.
-
-**Notice whether:**
-- There's a rhythm the eye can follow—some base unit (often 4px, 8px) that creates coherence
-- Proximity relationships reflect semantic relationships
-- Elements have room to be themselves, or feel crowded
-- Vertical rhythm creates scannable patterns, or things feel scattered
-
-**Common micro-fixes:**
-- Icons that need 1-2px optical alignment (they often sit wrong mathematically)
-- Text baselines that don't quite align with adjacent elements
-- Gaps between elements that are almost-but-not-quite consistent
-- Borders/dividers that are slightly too heavy or too light
-
-### 4. Timing and motion
-
-Movement reveals character. Rushed motion feels cheap. Sluggish motion feels broken.
-
-**Consider:**
-- How easing affects perceived weight—objects often feel better entering with ease-out, exiting with ease-in
-- Whether duration feels proportional to distance traveled
-- Whether stagger delays feel musical or mechanical
-- Whether hover states respond immediately but transition smoothly
-- Whether loading states feel alive, not just animated
-
-**Remove:**
-- Motion that exists for its own sake
-- Delays that add friction without adding meaning
-- Bounces and overshoots that feel performative
-- Transitions on properties that should change instantly
-
-### 5. Color micro-adjustments
-
-**Notice whether:**
-- Grays carry slight warmth or coolness that matches the palette
-- Borders feel integrated or arbitrary—deriving from text color (even at low opacity) often helps
-- Shadows are tinted toward the ambient color or feel disconnected
-- Hover states feel like natural progressions or jarring shifts
-- Disabled states feel muted or dirty
-
-### 6. Code as craft
-
-**Polish:**
-- Variable names that read as prose in context
-- Function lengths that fit in one mental chunk
-- Import organization that tells a story (external, internal, relative)
-- Whitespace that groups related statements
-- Comments that explain why, removed when they explain what
-
-**Remove:**
-- Lingering console.logs and TODO comments
-- Unused imports and variables
-- Commented-out code kept "just in case"
-- Inconsistent quote styles or semicolon usage
-
-### 7. The compound effect
-
-After individual refinements, step back and assess the whole:
-
-- Does it feel cohesive or like a collection of fixes?
-- Is there a consistent level of refinement throughout?
-- Have the changes improved the reading/viewing experience?
-- Does anything now stand out as under-polished by comparison?
+Given what this work is and who it's for, what does "polish" mean in this specific context? What would make this feel more like itself—more aligned with its purpose? Let that understanding guide which details deserve attention.
 
 ## What to output
 
 After polishing, provide:
 
-1. **Changes made** — Brief list of refinements applied
-2. **Rationale** — Why these specific details mattered (helps build intuition)
-3. **Remaining observations** — Details you noticed but chose not to change, and why
+1. **Context understood** — What you inferred about the work and its users. What "polish" means here.
+2. **Changes made** — Refinements applied, with the specific observation that prompted each.
+3. **Rationale** — Why each choice fits *this* context. Not generic craft principles—the specific reasoning for this work.
+4. **Left alone** — Details you noticed but chose not to change, and why they're right as-is for this context.
 
 ## Trust your eye
 
 Some refinements can't be justified by rules. A 1px shift that makes an icon "sit right." A 50ms timing adjustment that makes motion "feel better." A color that's "not quite" the computed value but reads correctly.
 
-These intuitions are valid. They come from accumulated exposure to quality work. The patterns in this document are starting points for building personal taste, not endpoints. Over time, you'll develop your own sense of what matters—and the confidence to override any guideline when your eye tells you otherwise.
+These intuitions are valid. They come from accumulated exposure to quality work. Over time, you'll develop your own sense of what matters—and the confidence to override any guideline when your eye tells you otherwise.
 
-Document your choices anyway—not to justify, but to build a vocabulary for what you're sensing. The goal isn't to follow these patterns. It's to internalize them until they disappear into instinct.
+Document your choices anyway—not to justify, but to build a vocabulary for what you're sensing.
 
 ## The standard
 
